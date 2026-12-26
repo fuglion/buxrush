@@ -1,0 +1,15 @@
+# Archivos privados del motor de precios y gestion interna
+generar_tienda.py
+*.csv
+notas_internas/
+
+# Entornos virtuales y cache de Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+
+# Archivos temporales del sistema operativo / editor
+.DS_Store
+Thumbs.db

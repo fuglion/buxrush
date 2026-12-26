@@ -1,0 +1,195 @@
+{
+  "modo_demo": false,
+  "whatsapp_numero": "573022174416",
+  "paquetes": [
+    {
+      "id": "r-10",
+      "robux": 10,
+      "precio_cop": 1000,
+      "categoria": "basicos",
+      "destacado": false
+    },
+    {
+      "id": "r-20",
+      "robux": 20,
+      "precio_cop": 1800,
+      "categoria": "basicos",
+      "destacado": false
+    },
+    {
+      "id": "r-30",
+      "robux": 30,
+      "precio_cop": 2500,
+      "categoria": "basicos",
+      "destacado": false
+    },
+    {
+      "id": "r-40",
+      "robux": 40,
+      "precio_cop": 3200,
+      "categoria": "basicos",
+      "destacado": false
+    },
+    {
+      "id": "r-50",
+      "robux": 50,
+      "precio_cop": 3500,
+      "categoria": "basicos",
+      "destacado": false
+    },
+    {
+      "id": "r-100",
+      "robux": 100,
+      "precio_cop": 6000,
+      "categoria": "basicos",
+      "destacado": false
+    },
+    {
+      "id": "r-150",
+      "robux": 150,
+      "precio_cop": 8500,
+      "categoria": "basicos",
+      "destacado": false
+    },
+    {
+      "id": "r-200",
+      "robux": 200,
+      "precio_cop": 11400,
+      "categoria": "basicos",
+      "destacado": false
+    },
+    {
+      "id": "r-300",
+      "robux": 300,
+      "precio_cop": 16900,
+      "categoria": "basicos",
+      "destacado": false
+    },
+    {
+      "id": "r-400",
+      "robux": 400,
+      "precio_cop": 22700,
+      "categoria": "basicos",
+      "destacado": false
+    },
+    {
+      "id": "r-500",
+      "robux": 500,
+      "precio_cop": 27800,
+      "categoria": "populares",
+      "destacado": false
+    },
+    {
+      "id": "r-600",
+      "robux": 600,
+      "precio_cop": 33300,
+      "categoria": "populares",
+      "destacado": false
+    },
+    {
+      "id": "r-800",
+      "robux": 800,
+      "precio_cop": 44400,
+      "categoria": "populares",
+      "destacado": false
+    },
+    {
+      "id": "r-1000",
+      "robux": 1000,
+      "precio_cop": 54900,
+      "categoria": "populares",
+      "destacado": true
+    },
+    {
+      "id": "r-1200",
+      "robux": 1200,
+      "precio_cop": 56100,
+      "categoria": "populares",
+      "destacado": false
+    },
+    {
+      "id": "r-1300",
+      "robux": 1300,
+      "precio_cop": 60800,
+      "categoria": "populares",
+      "destacado": false
+    },
+    {
+      "id": "r-1500",
+      "robux": 1500,
+      "precio_cop": 70000,
+      "categoria": "populares",
+      "destacado": false
+    },
+    {
+      "id": "r-1700",
+      "robux": 1700,
+      "precio_cop": 87400,
+      "categoria": "pro",
+      "destacado": false
+    },
+    {
+      "id": "r-2000",
+      "robux": 2000,
+      "precio_cop": 102600,
+      "categoria": "pro",
+      "destacado": false
+    },
+    {
+      "id": "r-2500",
+      "robux": 2500,
+      "precio_cop": 128300,
+      "categoria": "pro",
+      "destacado": false
+    },
+    {
+      "id": "r-2800",
+      "robux": 2800,
+      "precio_cop": 143800,
+      "categoria": "pro",
+      "destacado": false
+    },
+    {
+      "id": "r-3000",
+      "robux": 3000,
+      "precio_cop": 153900,
+      "categoria": "pro",
+      "destacado": false
+    },
+    {
+      "id": "r-3500",
+      "robux": 3500,
+      "precio_cop": 144600,
+      "categoria": "pro",
+      "destacado": false
+    },
+    {
+      "id": "r-4000",
+      "robux": 4000,
+      "precio_cop": 165200,
+      "categoria": "pro",
+      "destacado": false
+    },
+    {
+      "id": "r-4500",
+      "robux": 4500,
+      "precio_cop": 228800,
+      "categoria": "pro",
+      "destacado": false
+    },
+    {
+      "id": "r-5000",
+      "robux": 5000,
+      "precio_cop": 254200,
+      "categoria": "pro",
+      "destacado": false
+    },
+    {
+      "id": "r-7500",
+      "robux": 7500,
+      "precio_cop": 381300,
+      "categoria": "pro",
+      "destacado": false
+    }
+  ]
+}

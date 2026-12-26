@@ -1,0 +1,2002 @@
+<!DOCTYPE html>
+<html lang="es-CO">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>BuxRush · Recargas de Robux en Colombia (COP)</title>
+  <meta name="description" content="Recarga Robux al instante en Colombia con pines digitales oficiales canjeables en roblox.com/redeem. Sin contraseñas. Paga con Nequi, Bancolombia, Llave Bre-B, PayPal o Binance Pay.">
+  <meta name="theme-color" content="#060b19">
+
+  <!-- Open Graph / Compartir en redes y WhatsApp -->
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="es_CO">
+  <meta property="og:title" content="BuxRush · Recargas Oficiales de Robux en Colombia">
+  <meta property="og:description" content="Elige tu paquete de Robux en COP, selecciona tu medio de pago y recibe tu pin oficial al instante. 100% seguro y sin pedir contraseñas.">
+  <meta property="og:image" content="assets/logo-buxrush.png">
+
+  <link rel="icon" type="image/png" href="assets/favicon.png">
+
+  <!-- Google Fonts con fallback local en styles.css -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <!-- Sprites SVG reutilizables para iconos y moneda Robux -->
+  <svg class="svg-sprites" aria-hidden="true" focusable="false">
+    <defs>
+      <linearGradient id="grad-robux-gold" x1="0%" y1="0%" x2="100%" y2="100%">
+        <stop offset="0%" stop-color="#fff099"/>
+        <stop offset="45%" stop-color="#ffd700"/>
+        <stop offset="100%" stop-color="#ff9900"/>
+      </linearGradient>
+      <linearGradient id="grad-cyber-brand" x1="0%" y1="0%" x2="100%" y2="100%">
+        <stop offset="0%" stop-color="#00d4ff"/>
+        <stop offset="55%" stop-color="#ffd700"/>
+        <stop offset="100%" stop-color="#ffae00"/>
+      </linearGradient>
+    </defs>
+
+    <!-- Moneda Robux hexagonal -->
+    <symbol id="icon-robux" viewBox="0 0 32 32">
+      <polygon points="16,2 28,9 28,23 16,30 4,23 4,9" fill="none" stroke="url(#grad-robux-gold)" stroke-width="2.6" stroke-linejoin="round"/>
+      <polygon points="16,6 24.5,11 24.5,21 16,26 7.5,21 7.5,11" fill="url(#grad-robux-gold)" fill-opacity="0.16" stroke="url(#grad-robux-gold)" stroke-width="1.4" stroke-linejoin="round"/>
+      <rect x="12.2" y="12.2" width="7.6" height="7.6" rx="1.6" fill="url(#grad-robux-gold)"/>
+    </symbol>
+
+    <!-- Emblema fallback BuxRush (cuando logo-buxrush.png aun no existe) -->
+    <symbol id="icon-buxrush-emblem" viewBox="0 0 64 64">
+      <polygon points="32,3 57,17 57,47 32,61 7,47 7,17" fill="#0a1128" stroke="url(#grad-cyber-brand)" stroke-width="3" stroke-linejoin="round"/>
+      <polygon points="32,10 51,20.5 51,43.5 32,54 13,43.5 13,20.5" fill="none" stroke="#00d4ff" stroke-opacity="0.45" stroke-width="1.5"/>
+      <path d="M35.5 15L20 35h11.5L28.5 49 44 29H32.5L35.5 15z" fill="url(#grad-robux-gold)"/>
+    </symbol>
+
+    <!-- Iconos de confianza y UI -->
+    <symbol id="icon-shield" viewBox="0 0 24 24">
+      <path d="M12 2.5l7.5 3v5.8c0 4.9-3.2 9.2-7.5 10.7-4.3-1.5-7.5-5.8-7.5-10.7V5.5l7.5-3z" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linejoin="round"/>
+      <path d="M8.8 12.2l2.2 2.2 4.4-4.6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+    </symbol>
+
+    <symbol id="icon-no-pass" viewBox="0 0 24 24">
+      <rect x="5" y="10.5" width="14" height="10" rx="2.2" fill="none" stroke="currentColor" stroke-width="1.9"/>
+      <path d="M8.5 10.5V7.8a3.5 3.5 0 0 1 6.7-1.4" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"/>
+      <circle cx="12" cy="15.5" r="1.4" fill="currentColor"/>
+    </symbol>
+
+    <symbol id="icon-bolt" viewBox="0 0 24 24">
+      <path d="M13.5 2.5L5.5 13h6l-1 8.5 8-10.5h-6l1-8.5z" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linejoin="round"/>
+    </symbol>
+
+    <symbol id="icon-lock" viewBox="0 0 24 24">
+      <rect x="5" y="10.5" width="14" height="10" rx="2" fill="none" stroke="currentColor" stroke-width="2"/>
+      <path d="M8.5 10.5V7.5a3.5 3.5 0 0 1 7 0v3" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+    </symbol>
+
+    <symbol id="icon-search" viewBox="0 0 24 24">
+      <circle cx="10.8" cy="10.8" r="6.8" fill="none" stroke="currentColor" stroke-width="2"/>
+      <path d="M16 16l4.5 4.5" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/>
+    </symbol>
+
+    <symbol id="icon-close" viewBox="0 0 24 24">
+      <path d="M6 6l12 12M18 6L6 18" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/>
+    </symbol>
+
+    <symbol id="icon-check" viewBox="0 0 24 24">
+      <path d="M5 12.5l4.5 4.5L19 7.5" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+    </symbol>
+
+    <symbol id="icon-copy" viewBox="0 0 24 24">
+      <rect x="9" y="9" width="11" height="11" rx="2" fill="none" stroke="currentColor" stroke-width="1.9"/>
+      <path d="M15 9V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v7a2 2 0 0 0 2 2h3" fill="none" stroke="currentColor" stroke-width="1.9"/>
+    </symbol>
+
+    <symbol id="icon-external" viewBox="0 0 24 24">
+      <path d="M14 4h6v6M20 4l-9.5 9.5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M18 13v5a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h5" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"/>
+    </symbol>
+
+    <symbol id="icon-chevron" viewBox="0 0 24 24">
+      <path d="M6 9l6 6 6-6" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+    </symbol>
+
+    <symbol id="icon-whatsapp" viewBox="0 0 24 24">
+      <path d="M20.5 11.7a8.5 8.5 0 0 1-12.6 7.5L3.5 20.5l1.3-4.2A8.5 8.5 0 1 1 20.5 11.7z" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linejoin="round"/>
+      <path d="M9.3 8.8c.2-.4.4-.4.7-.4h.5c.2 0 .4.1.5.4l.7 1.7c.1.3 0 .5-.1.7l-.5.6c-.1.1-.2.3-.1.5.4.8 1.2 1.6 2 2 .2.1.4 0 .5-.1l.6-.5c.2-.2.5-.2.7-.1l1.7.7c.3.1.4.3.4.5v.5c0 .3-.2.6-.5.8-.5.3-1.4.5-2.6.1-1.4-.5-3-1.7-4.1-3.3-.9-1.2-1.2-2.4-.9-3.2.1-.3.2-.6.4-.9z" fill="currentColor"/>
+    </symbol>
+
+    <symbol id="icon-empty" viewBox="0 0 48 48">
+      <circle cx="22" cy="22" r="14" fill="none" stroke="currentColor" stroke-width="2.6" stroke-dasharray="5 4"/>
+      <path d="M32.5 32.5L42 42" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round"/>
+      <path d="M17 17l10 10M27 17L17 27" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"/>
+    </symbol>
+
+    <!-- Iconos vectoriales propios para los 5 metodos de pago -->
+    <symbol id="icon-nequi" viewBox="0 0 28 28">
+      <rect x="3" y="3" width="22" height="22" rx="6" fill="currentColor" fill-opacity="0.14" stroke="currentColor" stroke-width="1.8"/>
+      <path d="M9.5 19V9l9 10V9" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"/>
+      <circle cx="9.5" cy="9" r="1.4" fill="currentColor"/>
+    </symbol>
+
+    <symbol id="icon-bancolombia" viewBox="0 0 28 28">
+      <rect x="3" y="3" width="22" height="22" rx="6" fill="currentColor" fill-opacity="0.14" stroke="currentColor" stroke-width="1.8"/>
+      <path d="M7.5 11.2c3.8-1.4 9.2-1.4 13 0M7.5 15c3.8-1.4 9.2-1.4 13 0M7.5 18.8c3.8-1.4 9.2-1.4 13 0" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round"/>
+    </symbol>
+
+    <symbol id="icon-breb" viewBox="0 0 28 28">
+      <rect x="3" y="3" width="22" height="22" rx="6" fill="currentColor" fill-opacity="0.14" stroke="currentColor" stroke-width="1.8"/>
+      <circle cx="11.2" cy="14" r="3.4" fill="none" stroke="currentColor" stroke-width="2.1"/>
+      <path d="M14.6 14h6.4M18.5 14v2.8M21 14v2.1" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round"/>
+    </symbol>
+
+    <symbol id="icon-paypal" viewBox="0 0 28 28">
+      <rect x="3" y="3" width="22" height="22" rx="6" fill="currentColor" fill-opacity="0.14" stroke="currentColor" stroke-width="1.8"/>
+      <path d="M10.5 20L12.3 9h4.6c2.1 0 3.4 1.1 3.1 3.1-.3 2.1-1.9 3.4-4.1 3.4h-2.5l-.7 4.5h-2.2z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/>
+    </symbol>
+
+    <symbol id="icon-binance" viewBox="0 0 28 28">
+      <rect x="3" y="3" width="22" height="22" rx="6" fill="currentColor" fill-opacity="0.14" stroke="currentColor" stroke-width="1.8"/>
+      <polygon points="14,7.2 17.6,10.8 14,14.4 10.4,10.8" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/>
+      <polygon points="14,13.6 17.6,17.2 14,20.8 10.4,17.2" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/>
+      <circle cx="8.2" cy="14" r="1.4" fill="currentColor"/>
+      <circle cx="19.8" cy="14" r="1.4" fill="currentColor"/>
+    </symbol>
+
+    <!-- Iconos para los 3 pasos de Como Funciona -->
+    <symbol id="icon-step-1" viewBox="0 0 28 28">
+      <rect x="4" y="5" width="20" height="18" rx="3.5" fill="none" stroke="currentColor" stroke-width="1.9"/>
+      <path d="M9.5 14l2.8 2.8 6.2-6.3" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+    </symbol>
+
+    <symbol id="icon-step-2" viewBox="0 0 28 28">
+      <path d="M22.5 13.5a8.5 8.5 0 0 1-12.5 7.5L5.5 22.3l1.3-4.1A8.5 8.5 0 1 1 22.5 13.5z" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linejoin="round"/>
+      <path d="M10.5 13.5h7M10.5 10.5h4.5" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"/>
+    </symbol>
+
+    <symbol id="icon-step-3" viewBox="0 0 28 28">
+      <polygon points="14,3.5 23,8.7 23,19.3 14,24.5 5,19.3 5,8.7" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linejoin="round"/>
+      <path d="M15.2 8.2L10.5 14.5h3.8l-.8 5.3 4.8-6.3h-3.8l.7-5.3z" fill="currentColor"/>
+    </symbol>
+  </svg>
+
+  <!-- Atmosfera cyber de fondo (cuadricula + halos ambientales) -->
+  <div class="bg-atmosphere" aria-hidden="true">
+    <div class="bg-grid"></div>
+    <div class="bg-halo bg-halo--cyan"></div>
+    <div class="bg-halo bg-halo--gold"></div>
+  </div>
+
+  <a class="skip-link" href="#catalogo">Saltar al catálogo</a>
+
+  <!-- Navbar fija superior delgada -->
+  <header class="navbar" id="top">
+    <div class="container navbar-inner">
+      <a href="#top" class="brand-link" aria-label="BuxRush Inicio">
+        <span class="brand-logo-wrap">
+          <img
+            src="assets/logo-buxrush.png"
+            alt="Logo BuxRush"
+            class="brand-logo"
+            width="36"
+            height="36"
+            onerror="this.hidden=true;this.nextElementSibling.hidden=false;"
+          >
+          <span class="brand-logo-fallback" hidden aria-hidden="true">
+            <svg viewBox="0 0 64 64" width="36" height="36"><use href="#icon-buxrush-emblem"></use></svg>
+          </span>
+        </span>
+        <span class="brand-name">Bux<span class="brand-name-accent">Rush</span></span>
+      </a>
+
+      <nav class="nav-links" aria-label="Navegación principal">
+        <a href="#catalogo" class="nav-link" data-nav-target="catalogo">Catálogo</a>
+        <a href="#pagos" class="nav-link" data-nav-target="pagos">Pagos</a>
+        <a href="#como-funciona" class="nav-link" data-nav-target="como-funciona">Cómo funciona</a>
+        <a href="#faq" class="nav-link" data-nav-target="faq">FAQ</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <!-- Hero Section -->
+    <section class="hero" id="inicio" aria-labelledby="hero-title">
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <div class="status-pill">
+            <span class="status-dot" aria-hidden="true"></span>
+            <span>Entregas al instante · Colombia</span>
+          </div>
+
+          <h1 class="hero-title" id="hero-title">
+            RECARGAS ROBUX <span class="hero-title-accent">⚡ BuxRush</span>
+          </h1>
+
+          <p class="hero-subtitle">
+            Recarga tu saldo con <strong>pines digitales oficiales</strong> canjeables directamente en la web oficial de Roblox. Precios claros en pesos colombianos (COP) y atención directa.
+          </p>
+
+          <ul class="trust-badges" aria-label="Garantías del servicio">
+            <li class="trust-badge">
+              <svg class="trust-icon" aria-hidden="true"><use href="#icon-shield"></use></svg>
+              <span>100% Seguro</span>
+            </li>
+            <li class="trust-badge">
+              <svg class="trust-icon" aria-hidden="true"><use href="#icon-no-pass"></use></svg>
+              <span>Sin Contraseñas</span>
+            </li>
+            <li class="trust-badge">
+              <svg class="trust-icon" aria-hidden="true"><use href="#icon-bolt"></use></svg>
+              <span>Entrega al Instante</span>
+            </li>
+          </ul>
+
+          <div class="hero-actions">
+            <a href="#catalogo" class="btn btn-primary btn-glow">
+              <span>Ver paquetes</span>
+              <svg class="btn-icon" aria-hidden="true"><use href="#icon-bolt"></use></svg>
+            </a>
+            <button type="button" class="btn btn-secondary" id="hero-redeem-btn">
+              ¿Cómo canjear?
+            </button>
+          </div>
+        </div>
+
+        <div class="hero-visual" aria-hidden="true">
+          <div class="hero-orb">
+            <div class="hero-orb-ring hero-orb-ring--outer"></div>
+            <div class="hero-orb-ring hero-orb-ring--inner"></div>
+            <div class="hero-orb-glow"></div>
+
+            <div class="hero-logo-stage">
+              <img
+                src="assets/logo-buxrush.png"
+                alt="Logo BuxRush"
+                class="hero-logo-img"
+                width="260"
+                height="260"
+                onerror="this.hidden=true;this.nextElementSibling.hidden=false;"
+              >
+              <div class="hero-logo-fallback" hidden>
+                <svg class="hero-fallback-svg" viewBox="0 0 64 64">
+                  <use href="#icon-buxrush-emblem"></use>
+                </svg>
+                <span class="hero-fallback-label">BUXRUSH</span>
+                <span class="hero-fallback-sub">DIGITAL STORE</span>
+              </div>
+            </div>
+
+            <span class="orbit-coin orbit-coin--1">
+              <svg viewBox="0 0 32 32"><use href="#icon-robux"></use></svg>
+            </span>
+            <span class="orbit-coin orbit-coin--2">
+              <svg viewBox="0 0 32 32"><use href="#icon-robux"></use></svg>
+            </span>
+            <span class="orbit-coin orbit-coin--3">
+              <svg viewBox="0 0 32 32"><use href="#icon-robux"></use></svg>
+            </span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Medios de pago interactivos -->
+    <section class="section pagos-section" id="pagos" aria-labelledby="pagos-title">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-kicker">Paga como prefieras</span>
+          <h2 class="section-title" id="pagos-title">Medios de pago</h2>
+          <p class="section-subtitle">
+            Elige tu medio favorito: se guardará automáticamente y se incluirá en tu pedido de WhatsApp.
+          </p>
+        </div>
+
+        <div class="payments-grid" id="payments-grid" role="radiogroup" aria-label="Medios de pago disponibles">
+          <button
+            type="button"
+            class="payment-card is-selected"
+            role="radio"
+            aria-checked="true"
+            data-payment-id="nequi"
+            data-payment-name="Nequi"
+            style="--payment-accent: #da0081;"
+          >
+            <span class="payment-icon-wrap" aria-hidden="true">
+              <svg class="payment-icon"><use href="#icon-nequi"></use></svg>
+            </span>
+            <span class="payment-info">
+              <span class="payment-name">Nequi</span>
+              <span class="payment-desc">Transferencia al instante</span>
+            </span>
+            <span class="payment-check" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><use href="#icon-check"></use></svg>
+            </span>
+          </button>
+          <button
+            type="button"
+            class="payment-card"
+            role="radio"
+            aria-checked="false"
+            data-payment-id="bancolombia"
+            data-payment-name="Bancolombia"
+            style="--payment-accent: #fdda24;"
+          >
+            <span class="payment-icon-wrap" aria-hidden="true">
+              <svg class="payment-icon"><use href="#icon-bancolombia"></use></svg>
+            </span>
+            <span class="payment-info">
+              <span class="payment-name">Bancolombia</span>
+              <span class="payment-desc">App o corresponsal</span>
+            </span>
+            <span class="payment-check" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><use href="#icon-check"></use></svg>
+            </span>
+          </button>
+          <button
+            type="button"
+            class="payment-card"
+            role="radio"
+            aria-checked="false"
+            data-payment-id="bre-b"
+            data-payment-name="Llave Bre-B"
+            style="--payment-accent: #00e5a0;"
+          >
+            <span class="payment-icon-wrap" aria-hidden="true">
+              <svg class="payment-icon"><use href="#icon-breb"></use></svg>
+            </span>
+            <span class="payment-info">
+              <span class="payment-name">Llave Bre-B</span>
+              <span class="payment-desc">Transferencia inmediata 24/7</span>
+            </span>
+            <span class="payment-check" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><use href="#icon-check"></use></svg>
+            </span>
+          </button>
+          <button
+            type="button"
+            class="payment-card"
+            role="radio"
+            aria-checked="false"
+            data-payment-id="paypal"
+            data-payment-name="PayPal"
+            style="--payment-accent: #0070ba;"
+          >
+            <span class="payment-icon-wrap" aria-hidden="true">
+              <svg class="payment-icon"><use href="#icon-paypal"></use></svg>
+            </span>
+            <span class="payment-info">
+              <span class="payment-name">PayPal</span>
+              <span class="payment-desc">Pagos internacionales</span>
+            </span>
+            <span class="payment-check" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><use href="#icon-check"></use></svg>
+            </span>
+          </button>
+          <button
+            type="button"
+            class="payment-card"
+            role="radio"
+            aria-checked="false"
+            data-payment-id="binance"
+            data-payment-name="Binance Pay"
+            style="--payment-accent: #f3ba2f;"
+          >
+            <span class="payment-icon-wrap" aria-hidden="true">
+              <svg class="payment-icon"><use href="#icon-binance"></use></svg>
+            </span>
+            <span class="payment-info">
+              <span class="payment-name">Binance Pay</span>
+              <span class="payment-desc">USDT sin comisiones</span>
+            </span>
+            <span class="payment-check" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><use href="#icon-check"></use></svg>
+            </span>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Catalogo interactivo de 27 paquetes -->
+    <section class="section catalogo-section" id="catalogo" aria-labelledby="catalogo-title">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-kicker">Precios en pesos colombianos</span>
+          <h2 class="section-title" id="catalogo-title">Catálogo de paquetes</h2>
+          <p class="section-subtitle">
+            Toca cualquier paquete para seleccionarlo y preparar tu pedido en un clic.
+          </p>
+        </div>
+
+        <div class="catalog-controls">
+          <div class="filter-tabs" role="tablist" aria-label="Categorías de paquetes">
+            <button
+              type="button"
+              class="filter-tab is-active"
+              role="tab"
+              aria-selected="true"
+              data-filter="todos"
+            >
+              Todos <span class="tab-count">27</span>
+            </button>
+            <button
+              type="button"
+              class="filter-tab"
+              role="tab"
+              aria-selected="false"
+              data-filter="basicos"
+            >
+              Básicos 10-400 <span class="tab-count">10</span>
+            </button>
+            <button
+              type="button"
+              class="filter-tab"
+              role="tab"
+              aria-selected="false"
+              data-filter="populares"
+            >
+              Populares 500-1.500 <span class="tab-count">7</span>
+            </button>
+            <button
+              type="button"
+              class="filter-tab"
+              role="tab"
+              aria-selected="false"
+              data-filter="pro"
+            >
+              Pro 1.700-7.500 <span class="tab-count">10</span>
+            </button>
+          </div>
+
+          <div class="search-box">
+            <svg class="search-icon" aria-hidden="true"><use href="#icon-search"></use></svg>
+            <input
+              type="search"
+              id="catalog-search"
+              class="search-input"
+              placeholder="Busca una cantidad, ej: 1000"
+              autocomplete="off"
+              inputmode="numeric"
+              aria-label="Buscar paquete por cantidad de Robux"
+            >
+            <button
+              type="button"
+              id="search-clear"
+              class="search-clear"
+              aria-label="Limpiar búsqueda"
+              hidden
+            >
+              <svg viewBox="0 0 24 24" aria-hidden="true"><use href="#icon-close"></use></svg>
+            </button>
+          </div>
+        </div>
+
+        <p class="catalog-live-status" id="catalog-live-status" aria-live="polite" aria-atomic="true">
+          Mostrando 27 paquetes disponibles
+        </p>
+
+        <div class="packages-grid" id="packages-grid">
+          <button
+            type="button"
+            class="package-card tier-basicos"
+            data-package-id="r-10"
+            data-robux="10"
+            data-price="1000"
+            data-category="basicos"
+            data-featured="false"
+            aria-pressed="false"
+          >
+            <span class="card-spotlight" aria-hidden="true"></span>
+
+
+            <span class="badge-selected" aria-hidden="true">✓ Seleccionado</span>
+
+            <span class="package-top">
+              <span class="package-tier-pill">Básico</span>
+            </span>
+
+            <span class="package-amount">
+              <svg class="coin-icon" aria-hidden="true"><use href="#icon-robux"></use></svg>
+              <span class="robux-number">10</span>
+              <span class="robux-unit">Robux</span>
+            </span>
+
+            <span class="package-divider" aria-hidden="true"></span>
+
+            <span class="package-price">
+              <span class="price-symbol">$</span>
+              <span class="price-amount">1.000</span>
+              <span class="price-currency">COP</span>
+            </span>
+
+            <span class="package-action-hint">Toca para elegir</span>
+          </button>
+          <button
+            type="button"
+            class="package-card tier-basicos"
+            data-package-id="r-20"
+            data-robux="20"
+            data-price="1800"
+            data-category="basicos"
+            data-featured="false"
+            aria-pressed="false"
+          >
+            <span class="card-spotlight" aria-hidden="true"></span>
+
+
+            <span class="badge-selected" aria-hidden="true">✓ Seleccionado</span>
+
+            <span class="package-top">
+              <span class="package-tier-pill">Básico</span>
+            </span>
+
+            <span class="package-amount">
+              <svg class="coin-icon" aria-hidden="true"><use href="#icon-robux"></use></svg>
+              <span class="robux-number">20</span>
+              <span class="robux-unit">Robux</span>
+            </span>
+
+            <span class="package-divider" aria-hidden="true"></span>
+
+            <span class="package-price">
+              <span class="price-symbol">$</span>
+              <span class="price-amount">1.800</span>
+              <span class="price-currency">COP</span>
+            </span>
+
+            <span class="package-action-hint">Toca para elegir</span>
+          </button>
+          <button
+            type="button"
+            class="package-card tier-basicos"
+            data-package-id="r-30"
+            data-robux="30"
+            data-price="2500"
+            data-category="basicos"
+            data-featured="false"
+            aria-pressed="false"
+          >
+            <span class="card-spotlight" aria-hidden="true"></span>
+
+
+            <span class="badge-selected" aria-hidden="true">✓ Seleccionado</span>
+
+            <span class="package-top">
+              <span class="package-tier-pill">Básico</span>
+            </span>
+
+            <span class="package-amount">
+              <svg class="coin-icon" aria-hidden="true"><use href="#icon-robux"></use></svg>
+              <span class="robux-number">30</span>
+              <span class="robux-unit">Robux</span>
+            </span>
+
+            <span class="package-divider" aria-hidden="true"></span>
+
+            <span class="package-price">
+              <span class="price-symbol">$</span>
+              <span class="price-amount">2.500</span>
+              <span class="price-currency">COP</span>
+            </span>
+
+            <span class="package-action-hint">Toca para elegir</span>
+          </button>
+          <button
+            type="button"
+            class="package-card tier-basicos"
+            data-package-id="r-40"
+            data-robux="40"
+            data-price="3200"
+            data-category="basicos"
+            data-featured="false"
+            aria-pressed="false"
+          >
+            <span class="card-spotlight" aria-hidden="true"></span>
+
+
+            <span class="badge-selected" aria-hidden="true">✓ Seleccionado</span>
+
+            <span class="package-top">
+              <span class="package-tier-pill">Básico</span>
+            </span>
+
+            <span class="package-amount">
+              <svg class="coin-icon" aria-hidden="true"><use href="#icon-robux"></use></svg>
+              <span class="robux-number">40</span>
+              <span class="robux-unit">Robux</span>
+            </span>
+
+            <span class="package-divider" aria-hidden="true"></span>
+
+            <span class="package-price">
+              <span class="price-symbol">$</span>
+              <span class="price-amount">3.200</span>
+              <span class="price-currency">COP</span>
+            </span>
+
+            <span class="package-action-hint">Toca para elegir</span>
+          </button>
+          <button
+            type="button"
+            class="package-card tier-basicos"
+            data-package-id="r-50"
+            data-robux="50"
+            data-price="3500"
+            data-category="basicos"
+            data-featured="false"
+            aria-pressed="false"
+          >
+            <span class="card-spotlight" aria-hidden="true"></span>
+
+
+            <span class="badge-selected" aria-hidden="true">✓ Seleccionado</span>
+
+            <span class="package-top">
+              <span class="package-tier-pill">Básico</span>
+            </span>
+
+            <span class="package-amount">
+              <svg class="coin-icon" aria-hidden="true"><use href="#icon-robux"></use></svg>
+              <span class="robux-number">50</span>
+              <span class="robux-unit">Robux</span>
+            </span>
+
+            <span class="package-divider" aria-hidden="true"></span>
+
+            <span class="package-price">
+              <span class="price-symbol">$</span>
+              <span class="price-amount">3.500</span>
+              <span class="price-currency">COP</span>
+            </span>
+
+            <span class="package-action-hint">Toca para elegir</span>
+          </button>
+          <button
+            type="button"
+            class="package-card tier-basicos"
+            data-package-id="r-100"
+            data-robux="100"
+            data-price="6000"
+            data-category="basicos"
+            data-featured="false"
+            aria-pressed="false"
+          >
+            <span class="card-spotlight" aria-hidden="true"></span>
+
+
+            <span class="badge-selected" aria-hidden="true">✓ Seleccionado</span>
+
+            <span class="package-top">
+              <span class="package-tier-pill">Básico</span>
+            </span>
+
+            <span class="package-amount">
+              <svg class="coin-icon" aria-hidden="true"><use href="#icon-robux"></use></svg>
+              <span class="robux-number">100</span>
+              <span class="robux-unit">Robux</span>
+            </span>
+
+            <span class="package-divider" aria-hidden="true"></span>
+
+            <span class="package-price">
+              <span class="price-symbol">$</span>
+              <span class="price-amount">6.000</span>
+              <span class="price-currency">COP</span>
+            </span>
+
+            <span class="package-action-hint">Toca para elegir</span>
+          </button>
+          <button
+            type="button"
+            class="package-card tier-basicos"
+            data-package-id="r-150"
+            data-robux="150"
+            data-price="8500"
+            data-category="basicos"
+            data-featured="false"
+            aria-pressed="false"
+          >
+            <span class="card-spotlight" aria-hidden="true"></span>
+
+
+            <span class="badge-selected" aria-hidden="true">✓ Seleccionado</span>
+
+            <span class="package-top">
+              <span class="package-tier-pill">Básico</span>
+            </span>
+
+            <span class="package-amount">
+              <svg class="coin-icon" aria-hidden="true"><use href="#icon-robux"></use></svg>
+              <span class="robux-number">150</span>
+              <span class="robux-unit">Robux</span>
+            </span>
+
+            <span class="package-divider" aria-hidden="true"></span>
+
+            <span class="package-price">
+              <span class="price-symbol">$</span>
+              <span class="price-amount">8.500</span>
+              <span class="price-currency">COP</span>
+            </span>
+
+            <span class="package-action-hint">Toca para elegir</span>
+          </button>
+          <button
+            type="button"
+            class="package-card tier-basicos"
+            data-package-id="r-200"
+            data-robux="200"
+            data-price="11400"
+            data-category="basicos"
+            data-featured="false"
+            aria-pressed="false"
+          >
+            <span class="card-spotlight" aria-hidden="true"></span>
+
+
+            <span class="badge-selected" aria-hidden="true">✓ Seleccionado</span>
+
+            <span class="package-top">
+              <span class="package-tier-pill">Básico</span>
+            </span>
+
+            <span class="package-amount">
+              <svg class="coin-icon" aria-hidden="true"><use href="#icon-robux"></use></svg>
+              <span class="robux-number">200</span>
+              <span class="robux-unit">Robux</span>
+            </span>
+
+            <span class="package-divider" aria-hidden="true"></span>
+
+            <span class="package-price">
+              <span class="price-symbol">$</span>
+              <span class="price-amount">11.400</span>
+              <span class="price-currency">COP</span>
+            </span>
+
+            <span class="package-action-hint">Toca para elegir</span>
+          </button>
+          <button
+            type="button"
+            class="package-card tier-basicos"
+            data-package-id="r-300"
+            data-robux="300"
+            data-price="16900"
+            data-category="basicos"
+            data-featured="false"
+            aria-pressed="false"
+          >
+            <span class="card-spotlight" aria-hidden="true"></span>
+
+
+            <span class="badge-selected" aria-hidden="true">✓ Seleccionado</span>
+
+            <span class="package-top">
+              <span class="package-tier-pill">Básico</span>
+            </span>
+
+            <span class="package-amount">
+              <svg class="coin-icon" aria-hidden="true"><use href="#icon-robux"></use></svg>
+              <span class="robux-number">300</span>
+              <span class="robux-unit">Robux</span>
+            </span>
+
+            <span class="package-divider" aria-hidden="true"></span>
+
+            <span class="package-price">
+              <span class="price-symbol">$</span>
+              <span class="price-amount">16.900</span>
+              <span class="price-currency">COP</span>
+            </span>
+
+            <span class="package-action-hint">Toca para elegir</span>
+          </button>
+          <button
+            type="button"
+            class="package-card tier-basicos"
+            data-package-id="r-400"
+            data-robux="400"
+            data-price="22700"
+            data-category="basicos"
+            data-featured="false"
+            aria-pressed="false"
+          >
+            <span class="card-spotlight" aria-hidden="true"></span>
+
+
+            <span class="badge-selected" aria-hidden="true">✓ Seleccionado</span>
+
+            <span class="package-top">
+              <span class="package-tier-pill">Básico</span>
+            </span>
+
+            <span class="package-amount">
+              <svg class="coin-icon" aria-hidden="true"><use href="#icon-robux"></use></svg>
+              <span class="robux-number">400</span>
+              <span class="robux-unit">Robux</span>
+            </span>
+
+            <span class="package-divider" aria-hidden="true"></span>
+
+            <span class="package-price">
+              <span class="price-symbol">$</span>
+              <span class="price-amount">22.700</span>
+              <span class="price-currency">COP</span>
+            </span>
+
+            <span class="package-action-hint">Toca para elegir</span>
+          </button>
+          <button
+            type="button"
+            class="package-card tier-populares"
+            data-package-id="r-500"
+            data-robux="500"
+            data-price="27800"
+            data-category="populares"
+            data-featured="false"
+            aria-pressed="false"
+          >
+            <span class="card-spotlight" aria-hidden="true"></span>
+
+
+            <span class="badge-selected" aria-hidden="true">✓ Seleccionado</span>
+
+            <span class="package-top">
+              <span class="package-tier-pill">Popular</span>
+            </span>
+
+            <span class="package-amount">
+              <svg class="coin-icon" aria-hidden="true"><use href="#icon-robux"></use></svg>
+              <span class="robux-number">500</span>
+              <span class="robux-unit">Robux</span>
+            </span>
+
+            <span class="package-divider" aria-hidden="true"></span>
+
+            <span class="package-price">
+              <span class="price-symbol">$</span>
+              <span class="price-amount">27.800</span>
+              <span class="price-currency">COP</span>
+            </span>
+
+            <span class="package-action-hint">Toca para elegir</span>
+          </button>
+          <button
+            type="button"
+            class="package-card tier-populares"
+            data-package-id="r-600"
+            data-robux="600"
+            data-price="33300"
+            data-category="populares"
+            data-featured="false"
+            aria-pressed="false"
+          >
+            <span class="card-spotlight" aria-hidden="true"></span>
+
+
+            <span class="badge-selected" aria-hidden="true">✓ Seleccionado</span>
+
+            <span class="package-top">
+              <span class="package-tier-pill">Popular</span>
+            </span>
+
+            <span class="package-amount">
+              <svg class="coin-icon" aria-hidden="true"><use href="#icon-robux"></use></svg>
+              <span class="robux-number">600</span>
+              <span class="robux-unit">Robux</span>
+            </span>
+
+            <span class="package-divider" aria-hidden="true"></span>
+
+            <span class="package-price">
+              <span class="price-symbol">$</span>
+              <span class="price-amount">33.300</span>
+              <span class="price-currency">COP</span>
+            </span>
+
+            <span class="package-action-hint">Toca para elegir</span>
+          </button>
+          <button
+            type="button"
+            class="package-card tier-populares"
+            data-package-id="r-800"
+            data-robux="800"
+            data-price="44400"
+            data-category="populares"
+            data-featured="false"
+            aria-pressed="false"
+          >
+            <span class="card-spotlight" aria-hidden="true"></span>
+
+
+            <span class="badge-selected" aria-hidden="true">✓ Seleccionado</span>
+
+            <span class="package-top">
+              <span class="package-tier-pill">Popular</span>
+            </span>
+
+            <span class="package-amount">
+              <svg class="coin-icon" aria-hidden="true"><use href="#icon-robux"></use></svg>
+              <span class="robux-number">800</span>
+              <span class="robux-unit">Robux</span>
+            </span>
+
+            <span class="package-divider" aria-hidden="true"></span>
+
+            <span class="package-price">
+              <span class="price-symbol">$</span>
+              <span class="price-amount">44.400</span>
+              <span class="price-currency">COP</span>
+            </span>
+
+            <span class="package-action-hint">Toca para elegir</span>
+          </button>
+          <button
+            type="button"
+            class="package-card tier-populares is-featured"
+            data-package-id="r-1000"
+            data-robux="1000"
+            data-price="54900"
+            data-category="populares"
+            data-featured="true"
+            aria-pressed="false"
+          >
+            <span class="card-spotlight" aria-hidden="true"></span>
+
+            <span class="badge-featured">🔥 MÁS VENDIDO</span>
+
+            <span class="badge-selected" aria-hidden="true">✓ Seleccionado</span>
+
+            <span class="package-top">
+              <span class="package-tier-pill">Popular</span>
+            </span>
+
+            <span class="package-amount">
+              <svg class="coin-icon" aria-hidden="true"><use href="#icon-robux"></use></svg>
+              <span class="robux-number">1.000</span>
+              <span class="robux-unit">Robux</span>
+            </span>
+
+            <span class="package-divider" aria-hidden="true"></span>
+
+            <span class="package-price">
+              <span class="price-symbol">$</span>
+              <span class="price-amount">54.900</span>
+              <span class="price-currency">COP</span>
+            </span>
+
+            <span class="package-action-hint">Toca para elegir</span>
+          </button>
+          <button
+            type="button"
+            class="package-card tier-populares"
+            data-package-id="r-1200"
+            data-robux="1200"
+            data-price="56100"
+            data-category="populares"
+            data-featured="false"
+            aria-pressed="false"
+          >
+            <span class="card-spotlight" aria-hidden="true"></span>
+
+
+            <span class="badge-selected" aria-hidden="true">✓ Seleccionado</span>
+
+            <span class="package-top">
+              <span class="package-tier-pill">Popular</span>
+            </span>
+
+            <span class="package-amount">
+              <svg class="coin-icon" aria-hidden="true"><use href="#icon-robux"></use></svg>
+              <span class="robux-number">1.200</span>
+              <span class="robux-unit">Robux</span>
+            </span>
+
+            <span class="package-divider" aria-hidden="true"></span>
+
+            <span class="package-price">
+              <span class="price-symbol">$</span>
+              <span class="price-amount">56.100</span>
+              <span class="price-currency">COP</span>
+            </span>
+
+            <span class="package-action-hint">Toca para elegir</span>
+          </button>
+          <button
+            type="button"
+            class="package-card tier-populares"
+            data-package-id="r-1300"
+            data-robux="1300"
+            data-price="60800"
+            data-category="populares"
+            data-featured="false"
+            aria-pressed="false"
+          >
+            <span class="card-spotlight" aria-hidden="true"></span>
+
+
+            <span class="badge-selected" aria-hidden="true">✓ Seleccionado</span>
+
+            <span class="package-top">
+              <span class="package-tier-pill">Popular</span>
+            </span>
+
+            <span class="package-amount">
+              <svg class="coin-icon" aria-hidden="true"><use href="#icon-robux"></use></svg>
+              <span class="robux-number">1.300</span>
+              <span class="robux-unit">Robux</span>
+            </span>
+
+            <span class="package-divider" aria-hidden="true"></span>
+
+            <span class="package-price">
+              <span class="price-symbol">$</span>
+              <span class="price-amount">60.800</span>
+              <span class="price-currency">COP</span>
+            </span>
+
+            <span class="package-action-hint">Toca para elegir</span>
+          </button>
+          <button
+            type="button"
+            class="package-card tier-populares"
+            data-package-id="r-1500"
+            data-robux="1500"
+            data-price="70000"
+            data-category="populares"
+            data-featured="false"
+            aria-pressed="false"
+          >
+            <span class="card-spotlight" aria-hidden="true"></span>
+
+
+            <span class="badge-selected" aria-hidden="true">✓ Seleccionado</span>
+
+            <span class="package-top">
+              <span class="package-tier-pill">Popular</span>
+            </span>
+
+            <span class="package-amount">
+              <svg class="coin-icon" aria-hidden="true"><use href="#icon-robux"></use></svg>
+              <span class="robux-number">1.500</span>
+              <span class="robux-unit">Robux</span>
+            </span>
+
+            <span class="package-divider" aria-hidden="true"></span>
+
+            <span class="package-price">
+              <span class="price-symbol">$</span>
+              <span class="price-amount">70.000</span>
+              <span class="price-currency">COP</span>
+            </span>
+
+            <span class="package-action-hint">Toca para elegir</span>
+          </button>
+          <button
+            type="button"
+            class="package-card tier-pro"
+            data-package-id="r-1700"
+            data-robux="1700"
+            data-price="87400"
+            data-category="pro"
+            data-featured="false"
+            aria-pressed="false"
+          >
+            <span class="card-spotlight" aria-hidden="true"></span>
+
+
+            <span class="badge-selected" aria-hidden="true">✓ Seleccionado</span>
+
+            <span class="package-top">
+              <span class="package-tier-pill">Pro</span>
+            </span>
+
+            <span class="package-amount">
+              <svg class="coin-icon" aria-hidden="true"><use href="#icon-robux"></use></svg>
+              <span class="robux-number">1.700</span>
+              <span class="robux-unit">Robux</span>
+            </span>
+
+            <span class="package-divider" aria-hidden="true"></span>
+
+            <span class="package-price">
+              <span class="price-symbol">$</span>
+              <span class="price-amount">87.400</span>
+              <span class="price-currency">COP</span>
+            </span>
+
+            <span class="package-action-hint">Toca para elegir</span>
+          </button>
+          <button
+            type="button"
+            class="package-card tier-pro"
+            data-package-id="r-2000"
+            data-robux="2000"
+            data-price="102600"
+            data-category="pro"
+            data-featured="false"
+            aria-pressed="false"
+          >
+            <span class="card-spotlight" aria-hidden="true"></span>
+
+
+            <span class="badge-selected" aria-hidden="true">✓ Seleccionado</span>
+
+            <span class="package-top">
+              <span class="package-tier-pill">Pro</span>
+            </span>
+
+            <span class="package-amount">
+              <svg class="coin-icon" aria-hidden="true"><use href="#icon-robux"></use></svg>
+              <span class="robux-number">2.000</span>
+              <span class="robux-unit">Robux</span>
+            </span>
+
+            <span class="package-divider" aria-hidden="true"></span>
+
+            <span class="package-price">
+              <span class="price-symbol">$</span>
+              <span class="price-amount">102.600</span>
+              <span class="price-currency">COP</span>
+            </span>
+
+            <span class="package-action-hint">Toca para elegir</span>
+          </button>
+          <button
+            type="button"
+            class="package-card tier-pro"
+            data-package-id="r-2500"
+            data-robux="2500"
+            data-price="128300"
+            data-category="pro"
+            data-featured="false"
+            aria-pressed="false"
+          >
+            <span class="card-spotlight" aria-hidden="true"></span>
+
+
+            <span class="badge-selected" aria-hidden="true">✓ Seleccionado</span>
+
+            <span class="package-top">
+              <span class="package-tier-pill">Pro</span>
+            </span>
+
+            <span class="package-amount">
+              <svg class="coin-icon" aria-hidden="true"><use href="#icon-robux"></use></svg>
+              <span class="robux-number">2.500</span>
+              <span class="robux-unit">Robux</span>
+            </span>
+
+            <span class="package-divider" aria-hidden="true"></span>
+
+            <span class="package-price">
+              <span class="price-symbol">$</span>
+              <span class="price-amount">128.300</span>
+              <span class="price-currency">COP</span>
+            </span>
+
+            <span class="package-action-hint">Toca para elegir</span>
+          </button>
+          <button
+            type="button"
+            class="package-card tier-pro"
+            data-package-id="r-2800"
+            data-robux="2800"
+            data-price="143800"
+            data-category="pro"
+            data-featured="false"
+            aria-pressed="false"
+          >
+            <span class="card-spotlight" aria-hidden="true"></span>
+
+
+            <span class="badge-selected" aria-hidden="true">✓ Seleccionado</span>
+
+            <span class="package-top">
+              <span class="package-tier-pill">Pro</span>
+            </span>
+
+            <span class="package-amount">
+              <svg class="coin-icon" aria-hidden="true"><use href="#icon-robux"></use></svg>
+              <span class="robux-number">2.800</span>
+              <span class="robux-unit">Robux</span>
+            </span>
+
+            <span class="package-divider" aria-hidden="true"></span>
+
+            <span class="package-price">
+              <span class="price-symbol">$</span>
+              <span class="price-amount">143.800</span>
+              <span class="price-currency">COP</span>
+            </span>
+
+            <span class="package-action-hint">Toca para elegir</span>
+          </button>
+          <button
+            type="button"
+            class="package-card tier-pro"
+            data-package-id="r-3000"
+            data-robux="3000"
+            data-price="153900"
+            data-category="pro"
+            data-featured="false"
+            aria-pressed="false"
+          >
+            <span class="card-spotlight" aria-hidden="true"></span>
+
+
+            <span class="badge-selected" aria-hidden="true">✓ Seleccionado</span>
+
+            <span class="package-top">
+              <span class="package-tier-pill">Pro</span>
+            </span>
+
+            <span class="package-amount">
+              <svg class="coin-icon" aria-hidden="true"><use href="#icon-robux"></use></svg>
+              <span class="robux-number">3.000</span>
+              <span class="robux-unit">Robux</span>
+            </span>
+
+            <span class="package-divider" aria-hidden="true"></span>
+
+            <span class="package-price">
+              <span class="price-symbol">$</span>
+              <span class="price-amount">153.900</span>
+              <span class="price-currency">COP</span>
+            </span>
+
+            <span class="package-action-hint">Toca para elegir</span>
+          </button>
+          <button
+            type="button"
+            class="package-card tier-pro"
+            data-package-id="r-3500"
+            data-robux="3500"
+            data-price="144600"
+            data-category="pro"
+            data-featured="false"
+            aria-pressed="false"
+          >
+            <span class="card-spotlight" aria-hidden="true"></span>
+
+
+            <span class="badge-selected" aria-hidden="true">✓ Seleccionado</span>
+
+            <span class="package-top">
+              <span class="package-tier-pill">Pro</span>
+            </span>
+
+            <span class="package-amount">
+              <svg class="coin-icon" aria-hidden="true"><use href="#icon-robux"></use></svg>
+              <span class="robux-number">3.500</span>
+              <span class="robux-unit">Robux</span>
+            </span>
+
+            <span class="package-divider" aria-hidden="true"></span>
+
+            <span class="package-price">
+              <span class="price-symbol">$</span>
+              <span class="price-amount">144.600</span>
+              <span class="price-currency">COP</span>
+            </span>
+
+            <span class="package-action-hint">Toca para elegir</span>
+          </button>
+          <button
+            type="button"
+            class="package-card tier-pro"
+            data-package-id="r-4000"
+            data-robux="4000"
+            data-price="165200"
+            data-category="pro"
+            data-featured="false"
+            aria-pressed="false"
+          >
+            <span class="card-spotlight" aria-hidden="true"></span>
+
+
+            <span class="badge-selected" aria-hidden="true">✓ Seleccionado</span>
+
+            <span class="package-top">
+              <span class="package-tier-pill">Pro</span>
+            </span>
+
+            <span class="package-amount">
+              <svg class="coin-icon" aria-hidden="true"><use href="#icon-robux"></use></svg>
+              <span class="robux-number">4.000</span>
+              <span class="robux-unit">Robux</span>
+            </span>
+
+            <span class="package-divider" aria-hidden="true"></span>
+
+            <span class="package-price">
+              <span class="price-symbol">$</span>
+              <span class="price-amount">165.200</span>
+              <span class="price-currency">COP</span>
+            </span>
+
+            <span class="package-action-hint">Toca para elegir</span>
+          </button>
+          <button
+            type="button"
+            class="package-card tier-pro"
+            data-package-id="r-4500"
+            data-robux="4500"
+            data-price="228800"
+            data-category="pro"
+            data-featured="false"
+            aria-pressed="false"
+          >
+            <span class="card-spotlight" aria-hidden="true"></span>
+
+
+            <span class="badge-selected" aria-hidden="true">✓ Seleccionado</span>
+
+            <span class="package-top">
+              <span class="package-tier-pill">Pro</span>
+            </span>
+
+            <span class="package-amount">
+              <svg class="coin-icon" aria-hidden="true"><use href="#icon-robux"></use></svg>
+              <span class="robux-number">4.500</span>
+              <span class="robux-unit">Robux</span>
+            </span>
+
+            <span class="package-divider" aria-hidden="true"></span>
+
+            <span class="package-price">
+              <span class="price-symbol">$</span>
+              <span class="price-amount">228.800</span>
+              <span class="price-currency">COP</span>
+            </span>
+
+            <span class="package-action-hint">Toca para elegir</span>
+          </button>
+          <button
+            type="button"
+            class="package-card tier-pro"
+            data-package-id="r-5000"
+            data-robux="5000"
+            data-price="254200"
+            data-category="pro"
+            data-featured="false"
+            aria-pressed="false"
+          >
+            <span class="card-spotlight" aria-hidden="true"></span>
+
+
+            <span class="badge-selected" aria-hidden="true">✓ Seleccionado</span>
+
+            <span class="package-top">
+              <span class="package-tier-pill">Pro</span>
+            </span>
+
+            <span class="package-amount">
+              <svg class="coin-icon" aria-hidden="true"><use href="#icon-robux"></use></svg>
+              <span class="robux-number">5.000</span>
+              <span class="robux-unit">Robux</span>
+            </span>
+
+            <span class="package-divider" aria-hidden="true"></span>
+
+            <span class="package-price">
+              <span class="price-symbol">$</span>
+              <span class="price-amount">254.200</span>
+              <span class="price-currency">COP</span>
+            </span>
+
+            <span class="package-action-hint">Toca para elegir</span>
+          </button>
+          <button
+            type="button"
+            class="package-card tier-pro"
+            data-package-id="r-7500"
+            data-robux="7500"
+            data-price="381300"
+            data-category="pro"
+            data-featured="false"
+            aria-pressed="false"
+          >
+            <span class="card-spotlight" aria-hidden="true"></span>
+
+
+            <span class="badge-selected" aria-hidden="true">✓ Seleccionado</span>
+
+            <span class="package-top">
+              <span class="package-tier-pill">Pro</span>
+            </span>
+
+            <span class="package-amount">
+              <svg class="coin-icon" aria-hidden="true"><use href="#icon-robux"></use></svg>
+              <span class="robux-number">7.500</span>
+              <span class="robux-unit">Robux</span>
+            </span>
+
+            <span class="package-divider" aria-hidden="true"></span>
+
+            <span class="package-price">
+              <span class="price-symbol">$</span>
+              <span class="price-amount">381.300</span>
+              <span class="price-currency">COP</span>
+            </span>
+
+            <span class="package-action-hint">Toca para elegir</span>
+          </button>
+        </div>
+
+        <!-- Estado vacio cuando el buscador no encuentra coincidencias -->
+        <div class="empty-state" id="catalog-empty" hidden>
+          <div class="empty-state-icon" aria-hidden="true">
+            <svg viewBox="0 0 48 48"><use href="#icon-empty"></use></svg>
+          </div>
+          <h3 class="empty-state-title">Sin resultados en el radar</h3>
+          <p class="empty-state-text">
+            Ese paquete no existe, prueba con 1000 o elige una categoría
+          </p>
+          <button type="button" class="btn btn-primary" id="empty-reset-btn">
+            Ver todos los paquetes
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Seccion Como funciona + Simulador interactivo de canje -->
+    <section class="section how-section" id="como-funciona" aria-labelledby="how-title">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-kicker">Rápido y transparente</span>
+          <h2 class="section-title" id="how-title">¿Cómo funciona?</h2>
+          <p class="section-subtitle">
+            Tres pasos simples para cargar tu saldo sin exponer los datos de tu cuenta.
+          </p>
+        </div>
+
+        <ol class="steps-grid">
+          <li class="step-card">
+            <span class="step-number" aria-hidden="true">01</span>
+            <span class="step-icon-wrap" aria-hidden="true">
+              <svg class="step-icon"><use href="#icon-step-1"></use></svg>
+            </span>
+            <h3 class="step-title">1. Elige tu paquete</h3>
+            <p class="step-desc">
+              Explora los 27 montos disponibles en COP y selecciona tu método de pago preferido.
+            </p>
+          </li>
+
+          <li class="step-card">
+            <span class="step-number" aria-hidden="true">02</span>
+            <span class="step-icon-wrap" aria-hidden="true">
+              <svg class="step-icon"><use href="#icon-step-2"></use></svg>
+            </span>
+            <h3 class="step-title">2. Escríbenos y paga</h3>
+            <p class="step-desc">
+              Envía tu pedido prellenado por WhatsApp, confirma disponibilidad y realiza tu pago seguro.
+            </p>
+          </li>
+
+          <li class="step-card">
+            <span class="step-number" aria-hidden="true">03</span>
+            <span class="step-icon-wrap" aria-hidden="true">
+              <svg class="step-icon"><use href="#icon-step-3"></use></svg>
+            </span>
+            <h3 class="step-title">3. Recibe tus Robux al instante</h3>
+            <p class="step-desc">
+              Recibes tu pin digital oficial y lo canjeas tú mismo en la web oficial de Roblox en segundos.
+            </p>
+          </li>
+        </ol>
+
+        <!-- Acordeon desplegable con Simulador interactivo de canje en 3 pasos -->
+        <div class="redeem-accordion" id="redeem-accordion">
+          <button
+            type="button"
+            class="redeem-trigger"
+            id="redeem-toggle"
+            aria-expanded="false"
+            aria-controls="redeem-panel"
+          >
+            <span class="redeem-trigger-left">
+              <span class="redeem-badge">Simulador interactivo</span>
+              <span class="redeem-trigger-title">¿Cómo canjeo mi código?</span>
+            </span>
+            <svg class="accordion-chevron" aria-hidden="true"><use href="#icon-chevron"></use></svg>
+          </button>
+
+          <div class="redeem-panel" id="redeem-panel" hidden>
+            <div class="redeem-sim" id="redeem-simulator">
+              <div class="sim-stepper" role="tablist" aria-label="Pasos del simulador de canje">
+                <button type="button" class="sim-step-pill is-active" role="tab" aria-selected="true" data-sim-goto="1">
+                  <span class="sim-step-num">1</span> Sitio oficial
+                </button>
+                <button type="button" class="sim-step-pill" role="tab" aria-selected="false" data-sim-goto="2">
+                  <span class="sim-step-num">2</span> Ingresa el pin
+                </button>
+                <button type="button" class="sim-step-pill" role="tab" aria-selected="false" data-sim-goto="3">
+                  <span class="sim-step-num">3</span> Saldo acreditado
+                </button>
+              </div>
+
+              <div class="sim-stage">
+                <!-- Paso 1: Mini vista real de roblox.com/es/redeem + enlace directo -->
+                <div class="sim-screen is-active" data-sim-screen="1">
+                  <div class="sim-browser">
+                    <div class="sim-browser-bar">
+                      <span class="sim-dots" aria-hidden="true">
+                        <span></span><span></span><span></span>
+                      </span>
+                      <a
+                        href="https://www.roblox.com/es/redeem"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        class="sim-url-bar"
+                        title="Abrir página oficial de Roblox"
+                      >
+                        <svg class="sim-lock-icon" aria-hidden="true"><use href="#icon-lock"></use></svg>
+                        <span>https://www.roblox.com/es/redeem</span>
+                        <svg class="sim-url-ext" aria-hidden="true"><use href="#icon-external"></use></svg>
+                      </a>
+                    </div>
+                    <div class="sim-browser-body sim-browser-body--roblox">
+                      <div class="rbx-mock">
+                        <div class="rbx-topbar" aria-hidden="true">
+                          <span class="rbx-logo">ROBLOX</span>
+                          <span class="rbx-nav-item">Destacadas</span>
+                          <span class="rbx-nav-item">Mercado</span>
+                          <span class="rbx-nav-item">Robux</span>
+                          <span class="rbx-user-chip">
+                            <span class="rbx-avatar"></span>
+                            <span>@tu_usuario</span>
+                          </span>
+                        </div>
+                        <div class="rbx-layout">
+                          <aside class="rbx-sidebar" aria-hidden="true">
+                            <div class="rbx-side-user">
+                              <span class="rbx-avatar rbx-avatar--lg"></span>
+                              <div>
+                                <strong>Tu cuenta</strong>
+                                <span>@tu_usuario</span>
+                              </div>
+                            </div>
+                            <span class="rbx-side-link">Inicio</span>
+                            <span class="rbx-side-link">Perfil</span>
+                            <span class="rbx-side-link">Avatar</span>
+                            <span class="rbx-side-link is-current">Canjear</span>
+                          </aside>
+                          <div class="rbx-main">
+                            <span class="rbx-step-tag">Paso 1 · Entra con tu propia cuenta</span>
+                            <h4 class="rbx-title">Canjear códigos de Roblox</h4>
+                            <p class="rbx-sub">
+                              Inicia sesión en la web oficial de Roblox. Verás exactamente esta pantalla lista para ingresar tu código.
+                            </p>
+                            <div class="rbx-actions-row">
+                              <a
+                                href="https://www.roblox.com/es/redeem"
+                                target="_blank"
+                                rel="noopener noreferrer"
+                                class="btn btn-primary btn-sm"
+                              >
+                                <span>Abrir roblox.com/es/redeem</span>
+                                <svg class="btn-icon" aria-hidden="true"><use href="#icon-external"></use></svg>
+                              </a>
+                              <button type="button" class="btn btn-secondary btn-sm rbx-btn-dark" id="sim-next-to-2">
+                                Ver Paso 2 →
+                              </button>
+                            </div>
+                          </div>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+
+                <!-- Paso 2: Maqueta fiel del formulario "Canjear codigos de Roblox" -->
+                <div class="sim-screen" data-sim-screen="2" hidden>
+                  <div class="sim-browser">
+                    <div class="sim-browser-bar">
+                      <span class="sim-dots" aria-hidden="true">
+                        <span></span><span></span><span></span>
+                      </span>
+                      <a
+                        href="https://www.roblox.com/es/redeem"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        class="sim-url-bar"
+                        title="Abrir página oficial de Roblox"
+                      >
+                        <svg class="sim-lock-icon" aria-hidden="true"><use href="#icon-lock"></use></svg>
+                        <span>https://www.roblox.com/es/redeem</span>
+                        <svg class="sim-url-ext" aria-hidden="true"><use href="#icon-external"></use></svg>
+                      </a>
+                    </div>
+                    <div class="sim-browser-body sim-browser-body--roblox">
+                      <div class="rbx-mock">
+                        <div class="rbx-topbar" aria-hidden="true">
+                          <span class="rbx-logo">ROBLOX</span>
+                          <span class="rbx-nav-item">Destacadas</span>
+                          <span class="rbx-nav-item">Mercado</span>
+                          <span class="rbx-nav-item">Robux</span>
+                          <span class="rbx-user-chip">
+                            <span class="rbx-avatar"></span>
+                            <span>@tu_usuario</span>
+                          </span>
+                        </div>
+                        <div class="rbx-redeem-grid">
+                          <div class="rbx-redeem-col">
+                            <h4 class="rbx-title">Canjear códigos de Roblox</h4>
+                            <p class="rbx-sub">
+                              Ingresa tu tarjeta de regalo, objeto virtual o código promocional a continuación.
+                            </p>
+                            <label class="rbx-field-label" for="sim-code-input">Código</label>
+                            <div class="sim-redeem-form sim-redeem-form--rbx">
+                              <input
+                                type="text"
+                                id="sim-code-input"
+                                class="sim-code-input sim-code-input--rbx"
+                                placeholder="Escribe o pega tu pin aquí"
+                                readonly
+                                aria-label="Campo simulado de código de Roblox"
+                              >
+                              <button type="button" class="sim-redeem-btn sim-redeem-btn--rbx" id="sim-redeem-btn">
+                                Canjear
+                              </button>
+                            </div>
+                            <div class="rbx-actions-row">
+                              <button type="button" class="btn btn-primary btn-sm" id="sim-demo-btn">
+                                <svg class="btn-icon" aria-hidden="true"><use href="#icon-bolt"></use></svg>
+                                <span>Probar código demo</span>
+                              </button>
+                              <a
+                                href="https://www.roblox.com/es/redeem"
+                                target="_blank"
+                                rel="noopener noreferrer"
+                                class="btn btn-secondary btn-sm rbx-btn-dark"
+                              >
+                                <span>Ir a Roblox real</span>
+                                <svg class="btn-icon" aria-hidden="true"><use href="#icon-external"></use></svg>
+                              </a>
+                            </div>
+                          </div>
+                          <div class="rbx-info-col" aria-hidden="true">
+                            <span class="rbx-info-heading">Información adicional</span>
+                            <ul class="rbx-info-list">
+                              <li>Cómo canjear tarjetas de regalo</li>
+                              <li>Más ayuda sobre tarjetas regalo</li>
+                              <li>Seguridad de tu cuenta Roblox</li>
+                            </ul>
+                            <div class="rbx-promo-card">
+                              <span class="rbx-promo-logo">ROBLOX</span>
+                              <span class="rbx-promo-sub">Página oficial de canje</span>
+                            </div>
+                          </div>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+
+                <!-- Paso 3: Confirmacion de saldo acreditado + boton directo a Roblox -->
+                <div class="sim-screen" data-sim-screen="3" hidden>
+                  <div class="sim-success-card">
+                    <div class="sim-success-icon" aria-hidden="true">
+                      <svg viewBox="0 0 24 24"><use href="#icon-check"></use></svg>
+                    </div>
+                    <h4 class="sim-success-title">¡Saldo acreditado al instante!</h4>
+                    <p class="sim-screen-text">
+                      Así de fácil se canjea tu pin en la web oficial de Roblox. Cuando recibas tu código por WhatsApp, solo entra al enlace oficial y pégalo ahí.
+                    </p>
+                    <div class="sim-success-actions">
+                      <a
+                        href="https://www.roblox.com/es/redeem"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        class="btn btn-primary btn-sm"
+                      >
+                        <span>Ir a roblox.com/es/redeem</span>
+                        <svg class="btn-icon" aria-hidden="true"><use href="#icon-external"></use></svg>
+                      </a>
+                      <button type="button" class="btn btn-secondary btn-sm" id="sim-replay-btn">
+                        Repetir demo
+                      </button>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Preguntas Frecuentes -->
+    <section class="section faq-section" id="faq" aria-labelledby="faq-title">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-kicker">Resuelve tus dudas</span>
+          <h2 class="section-title" id="faq-title">Preguntas frecuentes</h2>
+        </div>
+
+        <div class="faq-list" id="faq-list">
+          <article class="faq-item">
+            <h3 class="faq-heading">
+              <button
+                type="button"
+                class="faq-trigger"
+                aria-expanded="false"
+                aria-controls="faq-password-panel"
+                id="faq-password-trigger"
+              >
+                <span>¿De verdad no necesitan mi contraseña?</span>
+                <svg class="accordion-chevron" aria-hidden="true"><use href="#icon-chevron"></use></svg>
+              </button>
+            </h3>
+            <div
+              class="faq-panel"
+              id="faq-password-panel"
+              role="region"
+              aria-labelledby="faq-password-trigger"
+              hidden
+            >
+              <p class="faq-answer">Nunca te pediremos contraseña, códigos 2FA ni acceso a tu cuenta. Entregamos pines digitales oficiales que tú mismo canjeas directamente en la página oficial roblox.com/es/redeem desde tu navegador.</p>
+            </div>
+          </article>
+          <article class="faq-item">
+            <h3 class="faq-heading">
+              <button
+                type="button"
+                class="faq-trigger"
+                aria-expanded="false"
+                aria-controls="faq-tiempo-panel"
+                id="faq-tiempo-trigger"
+              >
+                <span>¿Cuánto tarda en llegar el pin después de pagar?</span>
+                <svg class="accordion-chevron" aria-hidden="true"><use href="#icon-chevron"></use></svg>
+              </button>
+            </h3>
+            <div
+              class="faq-panel"
+              id="faq-tiempo-panel"
+              role="region"
+              aria-labelledby="faq-tiempo-trigger"
+              hidden
+            >
+              <p class="faq-answer">En horario de atención enviamos tu código digital en cuestión de minutos una vez verificado tu comprobante por WhatsApp. Al canjearlo en la web oficial, el saldo se acredita de inmediato.</p>
+            </div>
+          </article>
+          <article class="faq-item">
+            <h3 class="faq-heading">
+              <button
+                type="button"
+                class="faq-trigger"
+                aria-expanded="false"
+                aria-controls="faq-comprobante-panel"
+                id="faq-comprobante-trigger"
+              >
+                <span>¿Qué pasa si pago por Nequi, Bancolombia o Bre-B y tardo en enviar el comprobante?</span>
+                <svg class="accordion-chevron" aria-hidden="true"><use href="#icon-chevron"></use></svg>
+              </button>
+            </h3>
+            <div
+              class="faq-panel"
+              id="faq-comprobante-panel"
+              role="region"
+              aria-labelledby="faq-comprobante-trigger"
+              hidden
+            >
+              <p class="faq-answer">No te preocupes: tu pago queda registrado con su referencia bancaria. Solo envíanos la captura o número de comprobante por WhatsApp junto con el paquete elegido para validar la transferencia y liberarte tu pin.</p>
+            </div>
+          </article>
+          <article class="faq-item">
+            <h3 class="faq-heading">
+              <button
+                type="button"
+                class="faq-trigger"
+                aria-expanded="false"
+                aria-controls="faq-pagos-panel"
+                id="faq-pagos-trigger"
+              >
+                <span>¿Qué métodos de pago aceptan?</span>
+                <svg class="accordion-chevron" aria-hidden="true"><use href="#icon-chevron"></use></svg>
+              </button>
+            </h3>
+            <div
+              class="faq-panel"
+              id="faq-pagos-panel"
+              role="region"
+              aria-labelledby="faq-pagos-trigger"
+              hidden
+            >
+              <p class="faq-answer">Aceptamos Nequi, Bancolombia, Llave Bre-B, PayPal y Binance Pay. Puedes seleccionar tu medio preferido directamente en la tienda para que aparezca prellenado en tu mensaje de pedido.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <a href="#top" class="footer-handle">@BuxRush</a>
+        <p class="footer-tagline">Recargas digitales de Robux en COP · Colombia</p>
+      </div>
+
+      <nav class="footer-links" aria-label="Enlaces rápidos del pie de página">
+        <a href="#top">Inicio</a>
+        <a href="#catalogo">Catálogo</a>
+        <a href="#pagos">Pagos</a>
+        <a href="#como-funciona">Cómo funciona</a>
+        <a href="#faq">FAQ</a>
+      </nav>
+
+      <p class="footer-disclaimer">
+        Proyecto independiente de portafolio, aprendizaje y demostración. BuxRush no está afiliado, respaldado ni patrocinado oficialmente por Roblox Corporation. Roblox y Robux son marcas registradas de sus respectivos propietarios.
+      </p>
+    </div>
+  </footer>
+
+  <!-- Barra inferior sticky de pedido -->
+  <aside class="sticky-bar" id="sticky-bar" aria-label="Resumen de pedido seleccionado" aria-hidden="true">
+    <div class="container sticky-bar-inner">
+      <div class="sticky-summary">
+        <span class="sticky-coin" aria-hidden="true">
+          <svg viewBox="0 0 32 32"><use href="#icon-robux"></use></svg>
+        </span>
+        <div class="sticky-details">
+          <div class="sticky-main-line">
+            <strong id="sticky-robux">0 Robux</strong>
+            <span class="sticky-sep" aria-hidden="true">·</span>
+            <span class="sticky-total" id="sticky-price">$0 COP</span>
+          </div>
+          <div class="sticky-sub-line">
+            <span>Medio de pago:</span>
+            <span class="sticky-payment-pill" id="sticky-payment">Nequi</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="sticky-actions">
+        <button
+          type="button"
+          class="sticky-clear-btn"
+          id="sticky-clear-btn"
+          aria-label="Quitar paquete seleccionado"
+          title="Quitar selección"
+        >
+          <svg viewBox="0 0 24 24" aria-hidden="true"><use href="#icon-close"></use></svg>
+        </button>
+
+        <button type="button" class="btn btn-whatsapp" id="sticky-order-btn">
+          <svg class="btn-icon" aria-hidden="true"><use href="#icon-whatsapp"></use></svg>
+          <span>Pedir por WhatsApp</span>
+        </button>
+      </div>
+    </div>
+  </aside>
+
+  <!-- Modal de vista previa del pedido (Modo Demo) -->
+  <div
+    class="modal-backdrop"
+    id="order-modal"
+    role="dialog"
+    aria-modal="true"
+    aria-labelledby="modal-title"
+    hidden
+  >
+    <div class="modal-dialog" role="document">
+      <div class="modal-demo-ribbon">
+        Modo demostración · Vista previa del pedido (número ficticio)
+      </div>
+
+      <div class="modal-header">
+        <div>
+          <h2 class="modal-title" id="modal-title">Vista previa de tu pedido</h2>
+          <p class="modal-subtitle" id="modal-package-summary">1.000 Robux · $54.900 COP</p>
+        </div>
+        <button
+          type="button"
+          class="modal-close-btn"
+          id="modal-close-btn"
+          aria-label="Cerrar vista previa"
+        >
+          <svg viewBox="0 0 24 24" aria-hidden="true"><use href="#icon-close"></use></svg>
+        </button>
+      </div>
+
+      <div class="modal-body">
+        <div class="modal-payment-section">
+          <span class="modal-label">Cambiar medio de pago:</span>
+          <div class="modal-payment-pills" id="modal-payment-pills" role="radiogroup" aria-label="Seleccionar medio de pago en el pedido">
+            <button
+              type="button"
+              class="modal-pay-pill is-selected"
+              role="radio"
+              aria-checked="true"
+              data-modal-payment-id="nequi"
+              style="--payment-accent: #da0081;"
+            >
+              <svg class="modal-pay-icon" aria-hidden="true"><use href="#icon-nequi"></use></svg>
+              <span>Nequi</span>
+            </button>
+            <button
+              type="button"
+              class="modal-pay-pill"
+              role="radio"
+              aria-checked="false"
+              data-modal-payment-id="bancolombia"
+              style="--payment-accent: #fdda24;"
+            >
+              <svg class="modal-pay-icon" aria-hidden="true"><use href="#icon-bancolombia"></use></svg>
+              <span>Bancolombia</span>
+            </button>
+            <button
+              type="button"
+              class="modal-pay-pill"
+              role="radio"
+              aria-checked="false"
+              data-modal-payment-id="bre-b"
+              style="--payment-accent: #00e5a0;"
+            >
+              <svg class="modal-pay-icon" aria-hidden="true"><use href="#icon-breb"></use></svg>
+              <span>Llave Bre-B</span>
+            </button>
+            <button
+              type="button"
+              class="modal-pay-pill"
+              role="radio"
+              aria-checked="false"
+              data-modal-payment-id="paypal"
+              style="--payment-accent: #0070ba;"
+            >
+              <svg class="modal-pay-icon" aria-hidden="true"><use href="#icon-paypal"></use></svg>
+              <span>PayPal</span>
+            </button>
+            <button
+              type="button"
+              class="modal-pay-pill"
+              role="radio"
+              aria-checked="false"
+              data-modal-payment-id="binance"
+              style="--payment-accent: #f3ba2f;"
+            >
+              <svg class="modal-pay-icon" aria-hidden="true"><use href="#icon-binance"></use></svg>
+              <span>Binance Pay</span>
+            </button>
+          </div>
+        </div>
+
+        <div class="chat-preview-box">
+          <div class="chat-preview-header">
+            <span class="chat-dot" aria-hidden="true"></span>
+            <span>Mensaje listo para WhatsApp</span>
+          </div>
+          <pre class="chat-preview-text" id="modal-message-preview"></pre>
+        </div>
+      </div>
+
+      <div class="modal-footer">
+        <button type="button" class="btn btn-primary btn-glow" id="modal-copy-btn">
+          <svg class="btn-icon" aria-hidden="true"><use href="#icon-copy"></use></svg>
+          <span id="modal-copy-label">Copiar mensaje</span>
+        </button>
+        <a
+          href="#"
+          class="btn btn-secondary"
+          id="modal-whatsapp-link"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          <svg class="btn-icon" aria-hidden="true"><use href="#icon-external"></use></svg>
+          <span>Abrir enlace demo</span>
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Contenedor de toasts neones -->
+  <div class="toast-container" id="toast-container" aria-live="polite" aria-atomic="false"></div>
+
+  <!-- Configuracion publica inyectada por Jinja2 (autonomia total sin fetch) -->
+  <script id="buxrush-config" type="application/json">{"modo_demo":false,"whatsapp_numero":"573022174416","metodo_pago_defecto":"nequi","metodos_pago":[{"id":"nequi","nombre":"Nequi","acento":"#da0081","descripcion":"Transferencia al instante","icono_id":"icon-nequi","por_defecto":true},{"id":"bancolombia","nombre":"Bancolombia","acento":"#fdda24","descripcion":"App o corresponsal","icono_id":"icon-bancolombia","por_defecto":false},{"id":"bre-b","nombre":"Llave Bre-B","acento":"#00e5a0","descripcion":"Transferencia inmediata 24/7","icono_id":"icon-breb","por_defecto":false},{"id":"paypal","nombre":"PayPal","acento":"#0070ba","descripcion":"Pagos internacionales","icono_id":"icon-paypal","por_defecto":false},{"id":"binance","nombre":"Binance Pay","acento":"#f3ba2f","descripcion":"USDT sin comisiones","icono_id":"icon-binance","por_defecto":false}],"paquetes":[{"id":"r-10","robux":10,"precio_cop":1000,"categoria":"basicos","destacado":false},{"id":"r-20","robux":20,"precio_cop":1800,"categoria":"basicos","destacado":false},{"id":"r-30","robux":30,"precio_cop":2500,"categoria":"basicos","destacado":false},{"id":"r-40","robux":40,"precio_cop":3200,"categoria":"basicos","destacado":false},{"id":"r-50","robux":50,"precio_cop":3500,"categoria":"basicos","destacado":false},{"id":"r-100","robux":100,"precio_cop":6000,"categoria":"basicos","destacado":false},{"id":"r-150","robux":150,"precio_cop":8500,"categoria":"basicos","destacado":false},{"id":"r-200","robux":200,"precio_cop":11400,"categoria":"basicos","destacado":false},{"id":"r-300","robux":300,"precio_cop":16900,"categoria":"basicos","destacado":false},{"id":"r-400","robux":400,"precio_cop":22700,"categoria":"basicos","destacado":false},{"id":"r-500","robux":500,"precio_cop":27800,"categoria":"populares","destacado":false},{"id":"r-600","robux":600,"precio_cop":33300,"categoria":"populares","destacado":false},{"id":"r-800","robux":800,"precio_cop":44400,"categoria":"populares","destacado":false},{"id":"r-1000","robux":1000,"precio_cop":54900,"categoria":"populares","destacado":true},{"id":"r-1200","robux":1200,"precio_cop":56100,"categoria":"populares","destacado":false},{"id":"r-1300","robux":1300,"precio_cop":60800,"categoria":"populares","destacado":false},{"id":"r-1500","robux":1500,"precio_cop":70000,"categoria":"populares","destacado":false},{"id":"r-1700","robux":1700,"precio_cop":87400,"categoria":"pro","destacado":false},{"id":"r-2000","robux":2000,"precio_cop":102600,"categoria":"pro","destacado":false},{"id":"r-2500","robux":2500,"precio_cop":128300,"categoria":"pro","destacado":false},{"id":"r-2800","robux":2800,"precio_cop":143800,"categoria":"pro","destacado":false},{"id":"r-3000","robux":3000,"precio_cop":153900,"categoria":"pro","destacado":false},{"id":"r-3500","robux":3500,"precio_cop":144600,"categoria":"pro","destacado":false},{"id":"r-4000","robux":4000,"precio_cop":165200,"categoria":"pro","destacado":false},{"id":"r-4500","robux":4500,"precio_cop":228800,"categoria":"pro","destacado":false},{"id":"r-5000","robux":5000,"precio_cop":254200,"categoria":"pro","destacado":false},{"id":"r-7500","robux":7500,"precio_cop":381300,"categoria":"pro","destacado":false}]}</script>
+  <script src="app.js" defer></script>
+</body>
+</html>
