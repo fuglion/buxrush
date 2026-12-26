@@ -384,19 +384,19 @@ a {
   display: flex;
   align-items: center;
   justify-content: space-between;
-  gap: 10px;
+  gap: 6px;
 }
 
 .brand-link {
   display: inline-flex;
   align-items: center;
-  gap: 8px;
+  gap: 6px;
   flex-shrink: 0;
 }
 
 .brand-logo-wrap {
-  width: 40px;
-  height: 40px;
+  width: 32px;
+  height: 32px;
   display: inline-flex;
   align-items: center;
   justify-content: center;
@@ -420,7 +420,7 @@ a {
 
 .brand-name {
   font-family: var(--font-display);
-  font-size: 1.15rem;
+  font-size: 0.98rem;
   font-weight: 700;
   letter-spacing: 0.02em;
   color: var(--text-primary);
@@ -433,14 +433,14 @@ a {
 .nav-links {
   display: flex;
   align-items: center;
-  gap: 4px;
+  gap: 2px;
   min-width: 0;
 }
 
 .nav-link {
-  padding: 6px 8px;
+  padding: 5px 6px;
   border-radius: var(--radius-pill);
-  font-size: 0.78rem;
+  font-size: 0.72rem;
   font-weight: 600;
   color: var(--text-muted);
   white-space: nowrap;
@@ -2628,13 +2628,18 @@ a {
 
 /* Pantallas muy pequenas: evitar desbordes horizontales en navbar */
 @media (max-width: 390px) {
+  .brand-logo-wrap {
+    width: 28px;
+    height: 28px;
+  }
+
   .brand-name {
-    font-size: 1rem;
+    font-size: 0.9rem;
   }
 
   .nav-link {
-    padding: 5px 6px;
-    font-size: 0.72rem;
+    padding: 4px 5px;
+    font-size: 0.68rem;
   }
 }
 
@@ -2642,6 +2647,15 @@ a {
 @media (min-width: 640px) {
   .container {
     padding-inline: 24px;
+  }
+
+  .brand-logo-wrap {
+    width: 40px;
+    height: 40px;
+  }
+
+  .brand-name {
+    font-size: 1.15rem;
   }
 
   .nav-links {
