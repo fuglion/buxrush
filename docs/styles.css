@@ -576,6 +576,9 @@ a {
 }
 
 .hero-orb {
+  --orbit-r1: 132px;
+  --orbit-r2: 118px;
+  --orbit-r3: 142px;
   position: relative;
   width: min(290px, 76vw);
   aspect-ratio: 1;
@@ -2515,28 +2518,28 @@ a {
 
 @keyframes orbitCoinA {
   from {
-    transform: rotate(0deg) translateX(132px) rotate(0deg);
+    transform: rotate(0deg) translateX(var(--orbit-r1, 132px)) rotate(0deg);
   }
   to {
-    transform: rotate(360deg) translateX(132px) rotate(-360deg);
+    transform: rotate(360deg) translateX(var(--orbit-r1, 132px)) rotate(-360deg);
   }
 }
 
 @keyframes orbitCoinB {
   from {
-    transform: rotate(120deg) translateX(116px) rotate(-120deg);
+    transform: rotate(120deg) translateX(var(--orbit-r2, 118px)) rotate(-120deg);
   }
   to {
-    transform: rotate(480deg) translateX(116px) rotate(-480deg);
+    transform: rotate(480deg) translateX(var(--orbit-r2, 118px)) rotate(-480deg);
   }
 }
 
 @keyframes orbitCoinC {
   from {
-    transform: rotate(240deg) translateX(142px) rotate(-240deg);
+    transform: rotate(240deg) translateX(var(--orbit-r3, 142px)) rotate(-240deg);
   }
   to {
-    transform: rotate(600deg) translateX(142px) rotate(-600deg);
+    transform: rotate(600deg) translateX(var(--orbit-r3, 142px)) rotate(-600deg);
   }
 }
 
@@ -2778,6 +2781,9 @@ a {
   }
 
   .hero-orb {
+    --orbit-r1: 162px;
+    --orbit-r2: 146px;
+    --orbit-r3: 170px;
     width: 340px;
   }
 
@@ -2807,7 +2813,7 @@ a {
 }
 
 /* ==========================================================================
-   ACCESIBILIDAD: REDUCCION DE MOVIMIENTO
+   ACCESIBILIDAD: REDUCCION DE MOVIMIENTO (MANTENIENDO ORBITA DEL HERO)
    ========================================================================== */
 @media (prefers-reduced-motion: reduce) {
   html {
@@ -2822,15 +2828,23 @@ a {
     transition-duration: 0.01ms !important;
   }
 
+  .hero-logo-stage {
+    animation: floatHero 4.6s ease-in-out infinite !important;
+  }
+
+  .hero-orb-ring--outer {
+    animation: spinSlow 24s linear infinite !important;
+  }
+
   .orbit-coin--1 {
-    transform: translate(-122px, -54px);
+    animation: orbitCoinA 11s linear infinite !important;
   }
 
   .orbit-coin--2 {
-    transform: translate(118px, -36px);
+    animation: orbitCoinB 16s linear infinite reverse !important;
   }
 
   .orbit-coin--3 {
-    transform: translate(74px, 110px);
+    animation: orbitCoinC 21s linear infinite !important;
   }
 }
